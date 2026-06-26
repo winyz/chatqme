@@ -1,7 +1,7 @@
 # 
 **chatqme**
 
-AI Personal Assistant: A Cross-Platform LLM Interaction App Built with Flutter
+AI Personal Assistant【**chatqme**】: A Cross-Platform LLM Interaction App Built with Flutter
 
 🌟 Key Highlights
 
